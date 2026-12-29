@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#141414">
+  <meta name="description" content="Timorim Studio — независимая студия цифрового дизайна. Дизайн сайтов, интерфейсов и визуальных систем.">
+  <title>Timorim Studio — цифровой дизайн</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">К содержанию</a>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="Timorim Studio, на главную">
+      <svg class="brand-mark" viewBox="0 0 36 30" aria-hidden="true"><path d="M1 3h34l-4 6H1zM9 12h20l-4 6H9zM17 21h8l-4 6h-4z"/></svg>
+      <span>TIMORIM<span class="brand-light"> STUDIO</span></span>
+    </a>
+    <nav class="navigation" id="navigation" aria-label="Основная навигация">
+      <a href="#about">О студии</a>
+      <a href="#work">Проекты</a>
+      <a href="#services">Услуги</a>
+      <a class="mobile-contact" href="#contact">Контакт</a>
+    </nav>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="navigation">Меню <span class="menu-lines" aria-hidden="true"><i></i><i></i><i></i></span></button>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="hero-stage">
+        <h1 id="hero-title" class="hero-title">TIMORIM<span class="title-space"> </span>STUDIO</h1>
+        <button class="hero-preview" type="button" aria-label="Показать или скрыть фото ноутбука" aria-pressed="false">
+          <span class="hero-object"><img src="assets/product.jpg" alt=""></span>
+        </button>
+      </div>
+      <div class="hero-bottom">
+        <div class="hero-caption"><span class="micro">Независимая студия</span><p>Цифровой дизайн<br>с характером.</p><button class="pill pill-outline mobile-brief" type="button" data-brief>Обсудить проект <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M8 5h11v11"/></svg></button><span class="mobile-reassurance">Бриф за пару минут</span></div>
+        <a class="scroll-link" href="#about"><span>Листать дальше</span><span class="round-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v15m-6-6 6 6 6-6"/></svg></span></a>
+      </div>
+    </section>
+
+    <section class="founder light-section section-pad" id="about" aria-labelledby="founder-title">
+      <div class="founder-layout reveal">
+        <div>
+          <span class="micro">О создателе</span>
+          <h2 id="founder-title">Я Тимофей</h2>
+        </div>
+        <div class="founder-copy">
+          <p>Я создал Timorim Studio и занимаюсь сайтами для малого бизнеса. Продумываю структуру, дизайн и разработку, чтобы посетитель быстро находил услуги и контакты.</p>
+          <p>Со мной вы обсуждаете задачу напрямую. В начале согласуем объём работы, а по ходу проекта я показываю промежуточные этапы.</p>
+          <a class="pill pill-outline" href="https://t.me/timorimstud" target="_blank" rel="noopener noreferrer">Написать Тимофею <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M8 5h11v11"/></svg></a>
+          <a class="pill pill-outline" href="#services">Посмотреть услуги <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="work light-section section-pad" id="work" aria-labelledby="work-title">
+      <div class="section-heading reveal">
+        <span class="micro">02 / Избранное</span>
+        <h2 id="work-title">Проекты и&nbsp;концепты</h2>
+        <p>Три направления визуального исследования студии.</p>
+      </div>
+      <div class="project-grid">
+        <button class="project project-feature reveal" type="button" data-project="0">
+          <span class="project-art feature-art"><img src="assets/product.jpg" alt=""><span class="art-corner">TS / 01</span></span>
+          <span class="project-meta"><span><strong>Terrain</strong><small>Концепт интерфейса</small></span><span class="project-arrow"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M8 5h11v11"/></svg></span></span>
+        </button>
+        <button class="project reveal" type="button" data-project="1">
+          <span class="project-art type-art" aria-hidden="true"><span class="type-art-grid"></span><span class="type-art-word">FORMA</span><span class="art-corner">TYPE STUDY / 02</span></span>
+          <span class="project-meta"><span><strong>Forma</strong><small>Типографическая система</small></span><span class="project-arrow"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M8 5h11v11"/></svg></span></span>
+        </button>
+        <button class="project reveal" type="button" data-project="2">
+          <span class="project-art orbit-art" aria-hidden="true"><span class="orbit-art-ring"></span><span class="orbit-art-core"></span><span class="art-corner">VISUAL STUDY / 03</span></span>
+          <span class="project-meta"><span><strong>Field</strong><small>Визуальная идентичность</small></span><span class="project-arrow"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M8 5h11v11"/></svg></span></span>
+        </button>
+      </div>
+    </section>
+
+    <section class="case-section dark-section section-pad" id="studio-case" aria-labelledby="case-title">
+      <div class="section-heading reveal">
+        <span class="micro">Готовый проект / Кофейня</span>
+        <h2 id="case-title">Сайт кофейни «Зёрна»</h2>
+      </div>
+      <div class="case-layout">
+        <a class="case-preview reveal" href="cases/zerna/index.html" target="_blank" rel="noopener noreferrer" aria-label="Открыть сайт кофейни Зёрна">
+          <span class="case-browser" aria-hidden="true">
+            <span class="case-browser-bar"><i></i><i></i><i></i><span>Зёрна / Кофейня</span></span>
+            <span class="case-browser-hero case-zerna-hero">
+              <span class="case-browser-label">Городская кофейня</span>
+              <strong>Кофе, к которому<br>возвращаются<span>.</span></strong>
+              <span class="case-browser-button">Смотреть меню</span>
+            </span>
+          </span>
+          <span class="case-preview-caption">Визуальное превью / Открыть сайт <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M8 5h11v11"/></svg></span>
+        </a>
+        <div class="case-details reveal">
+          <article><span class="micro">01 / Задача</span><p>Создать демонстрационный сайт кофейни, где гость может изучить меню, выбрать напиток и узнать, как найти заведение.</p></article>
+          <article><span class="micro">02 / Процесс</span><p>Оформил первый экран и меню, добавил фильтры категорий, настройку напитков и корзину. Подготовил инструменты демонстрации для кофейни.</p></article>
+          <article><span class="micro">03 / Результат</span><p>Адаптивный сайт с интерактивным меню, корзиной, картой гостя и демонстрацией QR-меню и аналитики заказов.</p></article>
+          <a class="pill pill-outline" href="cases/zerna/index.html" target="_blank" rel="noopener noreferrer">Открыть сайт «Зёрна» <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M8 5h11v11"/></svg></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="services dark-section section-pad" id="services" aria-labelledby="services-title">
+      <div class="section-heading reveal">
+        <span class="micro">03 / Направления</span>
+        <h2 id="services-title">Что делает студия</h2>
+      </div>
+      <div class="service-layout">
+        <div class="service-visual" aria-hidden="true">
+          <div class="service-ring"></div>
+          <div class="service-visual-card" id="service-visual-card"><span id="visual-code">01 / 04</span><strong id="visual-name">WEB</strong><span>Timorim Studio</span></div>
+        </div>
+        <div class="service-list" aria-label="Направления работы">
+          <button type="button" class="service-option active" data-service="0" aria-pressed="true"><span>01</span> Дизайн сайтов</button>
+          <button type="button" class="service-option" data-service="1" aria-pressed="false"><span>02</span> Интерфейсы</button>
+          <button type="button" class="service-option" data-service="2" aria-pressed="false"><span>03</span> Айдентика</button>
+          <button type="button" class="service-option" data-service="3" aria-pressed="false"><span>04</span> Дизайн-системы</button>
+          <p id="service-description" aria-live="polite">Промосайты и портфолио с выразительной типографикой, адаптивной сеткой и понятной навигацией.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="process light-section section-pad" id="process" aria-labelledby="process-title">
+      <div class="section-heading reveal"><span class="micro">04 / Подход</span><h2 id="process-title">Как строится работа</h2></div>
+      <div class="process-list">
+        <article class="process-step reveal"><span class="micro">01 / Исследование</span><h3>Находим задачу</h3><p>Обсуждаем аудиторию, цели и ограничения. Собираем материалы и определяем критерии результата.</p></article>
+        <article class="process-step reveal"><span class="micro">02 / Концепция</span><h3>Выбираем направление</h3><p>Формируем визуальный язык и проверяем ключевые экраны на прототипе.</p></article>
+        <article class="process-step reveal"><span class="micro">03 / Реализация</span><h3>Доводим до деталей</h3><p>Готовим адаптивные макеты, состояния элементов и материалы для передачи в разработку.</p></article>
+      </div>
+    </section>
+
+    <footer class="contact dark-section section-pad" id="contact">
+      <span class="micro">05 / Контакт</span>
+      <h2>Есть идея для проекта?</h2>
+      <p>Расскажите о задаче. Соберём исходные данные для первого разговора.</p>
+      <a class="contact-link" href="https://t.me/timorimstud" target="_blank" rel="noopener noreferrer">Telegram / @timorimstud <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M8 5h11v11"/></svg></a>
+      <div class="footer-rocks">
+        <div class="footer-line"><a href="#top">TIMORIM STUDIO</a><a href="#top">Наверх <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20V5m-6 6 6-6 6 6"/></svg></a></div>
+      </div>
+    </footer>
+  </main>
+
+  <dialog class="dialog" id="project-dialog" aria-labelledby="project-dialog-title">
+    <button class="dialog-close" type="button" data-close aria-label="Закрыть окно"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button>
+    <span class="micro" id="project-dialog-category"></span>
+    <h2 id="project-dialog-title"></h2>
+    <p id="project-dialog-text"></p>
+    <div id="project-dialog-art" class="dialog-art"></div>
+    <button class="pill pill-outline" type="button" data-close>Вернуться к проектам</button>
+  </dialog>
+
+  <dialog class="dialog" id="brief-dialog" aria-labelledby="brief-title">
+    <button class="dialog-close" type="button" data-close aria-label="Закрыть окно"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button>
+    <span class="micro">Timorim Studio / Бриф</span>
+    <h2 id="brief-title">Расскажите о задаче</h2>
+    <a class="contact-link" href="https://t.me/timorimstud" target="_blank" rel="noopener noreferrer">Написать @timorimstud <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M8 5h11v11"/></svg></a>
+    <form id="brief-form">
+      <label>Ваше имя<input name="name" autocomplete="name" required placeholder="Как к вам обращаться"></label>
+      <label>Направление<select name="type"><option>Дизайн сайта</option><option>Интерфейс</option><option>Айдентика</option><option>Дизайн-система</option><option>Другое</option></select></label>
+      <label>О проекте<textarea name="details" required rows="4" placeholder="Цель, сроки и что уже готово"></textarea></label>
+      <button class="pill pill-solid" type="submit">Подготовить сообщение <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M8 5h11v11"/></svg></button>
+      <p class="form-status" role="status" id="form-status"></p>
+      <a class="pill pill-outline" id="telegram-link" target="_blank" rel="noopener noreferrer" hidden>Открыть Telegram <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M8 5h11v11"/></svg></a>
+    </form>
+  </dialog>
+</body>
+</html>
